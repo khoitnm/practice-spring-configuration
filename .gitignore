@@ -32,3 +32,6 @@ nbdist/
 
 **/application-fullmylocal.yml
 **/application-componenttest.yml
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
